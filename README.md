@@ -1,6 +1,4 @@
-# CPSC 352: Artificial Intelligence — Final Capstone Project Starter Package
-**Department of Computer Science — Trinity College**  
-**Instructor:** Prof. Chandranil Chakraborttii | **Term:** Fall 2026  
+
 
 ---
 
