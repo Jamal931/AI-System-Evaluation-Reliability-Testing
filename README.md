@@ -44,19 +44,9 @@ active_corpus_file = 'data/turnkey/corpus_project_a_trinity.json'
 ```
 Run the verification cell: it will confirm that your selected corpus passes the **≥ 100 documents and ≥ 25,000 words floor** with all checks green.
 
-### Step 3: Complete Milestone 1 (Due Friday, Nov 28)
+### Step 3: Complete Milestone 1
 Draft your **25 stratified queries** (`queries.tsv`) across our 4 strata (Paraphrase, Exact Acronym, Negative/Abstention, Multi-Hop) and annotate `qrels.tsv` across your two team members. Run Module 2 of the notebook to compute your observed agreement, chance agreement, and Cohen's κ.
 
 ---
 
-## 📅 Milestone Summary & Deadlines
 
-* **Milestone 1 (Due Friday, Nov 28, 11:59 PM):**  
-  Proposal & Ground Truth Artifacts (`queries.tsv` across 4 strata, `qrels.tsv` with Cohen's κ, verified corpus).
-* **Milestone 2 (Due Monday, Dec 01, 11:59 PM):**  
-  Functional Colab notebook with active Baseline and ReAct+CSP Agent systems, producing execution logs and retrieval traces.
-* **Milestone 3 (Due Monday, Dec 08, 11:59 PM):**  
-  Final submission: Clean GitHub repo, 4–6 page PDF Technical Report with 95% bootstrap CIs and paired t-tests, and a **mandatory 5-minute individual oral code defense** with Prof. Chakraborttii.
-
----
-*Department of Computer Science — Trinity College (Hartford, CT)*
