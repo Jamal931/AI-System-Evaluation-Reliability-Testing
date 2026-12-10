@@ -1,0 +1,26 @@
+query_id	stratum	query_text
+q01	paraphrase	Which course explores how racial inequality influences the development of cities?
+q02	paraphrase	Which course uses public humanities to examine the causes of mass imprisonment?
+q03	paraphrase	Which course examines how sports influence American culture and society?
+q04	paraphrase	Which course explores how Indigenous communities maintain connections to their ancestral lands in northeastern North America?
+q05	paraphrase	Which course examines the relationship between universities and their surrounding communities?
+q06	paraphrase	Which course studies how economic systems and racial inequality influence one another?
+q07	paraphrase	Which course examines how people learn to read and how reading influences literary production?
+q08	paraphrase	Which course investigates the construction of male identity in American society?
+q09	exact_code	What approvals are required to enroll in American Studies 498?
+q10	exact_code	What is the credit range for American Studies 466?
+q11	exact_code	What topics are covered in American Studies 314?
+q12	exact_code	What distribution designation is listed for American Studies 371?
+q13	exact_code	When are American Studies majors ordinarily expected to take American Studies 301?
+q14	exact_code	What permissions do undergraduates need to enroll in American Studies 801?
+q15	exact_code	What are the enrollment restrictions for American Studies 450?
+q16	exact_code	What requirements must students satisfy to enroll in American Studies 490?
+q17	negative	What is the tuition fee at Harvard University?
+q18	negative	What are the prerequisites for CPSC 999?
+q19	negative	What is the tuition fee for Trinity College's 2027 summer semester?
+q20	negative	What are the admission requirements for medical school at Oxford University?
+q21	negative	What is the application deadline for the 2027 NASA summer internship?
+q22	multi_hop	How do the enrollment approval requirements for American Studies 466 and 490 differ?
+q23	multi_hop	Which American Studies courses examine slavery on campus and racial inequality in the criminal justice system, and what methodological requirement do they share?
+q24	multi_hop	How do American Studies 223 and 450 differ in their approaches to studying imprisonment, and which has explicit restrictions on first-year students?
+q25	multi_hop	What are the differences between the approval requirements for American Studies 498 and graduate Research Project 953?

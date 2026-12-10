@@ -1,0 +1,52 @@
+[
+  {
+    "doc_id": "cpsc_352_bulletin",
+    "title": "CPSC 352: Artificial Intelligence",
+    "text": "CPSC 352 Artificial Intelligence. An introduction to the foundational concepts of modern artificial intelligence. Topics include uninformed and heuristic search (BFS, DFS, A*), adversarial game tree search (Minimax, Alpha-Beta pruning), constraint satisfaction problems (backtracking, forward checking, AC-3), machine learning, neural dense embeddings, vector retrieval, and agent control loops. Prerequisites: CPSC 215 (Data Structures) and MATH 131 (Calculus I), or permission of instructor. Offered annually in Fall."
+  },
+  {
+    "doc_id": "cpsc_215_bulletin",
+    "title": "CPSC 215: Data Structures and Algorithms",
+    "text": "CPSC 215 Data Structures and Algorithms. Representation and manipulation of abstract data structures including linked lists, stacks, queues, trees, heaps, hash tables, and graphs. Analysis of sorting and searching algorithms, asymptotic runtime complexity (Big-O notation), and recursive problem solving. Prerequisites: CPSC 115 with a grade of C- or better. Offered every semester."
+  },
+  {
+    "doc_id": "math_131_bulletin",
+    "title": "MATH 131: Calculus I",
+    "text": "MATH 131 Calculus I. Differential and integral calculus of single-variable algebraic and transcendental functions. Limits, continuity, derivatives, Mean Value Theorem, optimization, curve sketching, Riemann sums, and the Fundamental Theorem of Calculus. Prerequisites: Strong high school algebra and trigonometry background or placement exam. Offered every semester."
+  },
+  {
+    "doc_id": "cpsc_major_requirements",
+    "title": "Computer Science Major Requirements",
+    "text": "Requirements for the Bachelor of Science in Computer Science: A student must complete 12 courses in Computer Science and Mathematics. Core courses include CPSC 115, CPSC 215, CPSC 275 (Computer Systems), CPSC 315 (Design and Analysis of Algorithms), and MATH 131 or MATH 205. In addition, students must complete four 300-level CPSC electives, one of which must be designated as a Capstone or Senior Seminar (CPSC 352 qualifies as a core systems elective)."
+  },
+  {
+    "doc_id": "writing_intensive_policy",
+    "title": "Trinity General Education: Writing Intensive (WI) Courses",
+    "text": "Trinity College General Education Writing Intensive Requirement: Every student must complete at least two Writing Intensive (WI) courses prior to graduation. Typically, the first WI requirement is satisfied by the First-Year Seminar. The second WI course must be completed within the student's declared major. In Computer Science, CPSC 315 and senior thesis courses carry Writing Intensive designation."
+  },
+  {
+    "doc_id": "cpsc_prereq_waiver_policy",
+    "title": "CPSC Department Prerequisite Waiver Policy",
+    "text": "Prerequisite Waiver Guidelines: Students seeking to waive prerequisite courses (e.g. taking CPSC 352 without MATH 131) must submit a formal Departmental Petition accompanied by unofficial transcripts and an endorsement from the course instructor. Waivers are granted only if the student has demonstrated equivalent competency via AP Calculus scores, advanced discrete mathematics, or relevant industry experience."
+  },
+  {
+    "doc_id": "cpsc_315_bulletin",
+    "title": "CPSC 315: Design and Analysis of Algorithms",
+    "text": "CPSC 315 Design and Analysis of Algorithms. Advanced algorithm design techniques: divide-and-conquer, dynamic programming, greedy algorithms, amortized analysis, graph algorithms, and NP-completeness. Designated as a Writing Intensive (WI) course within the Computer Science major. Prerequisites: CPSC 215 and MATH 205 (Discrete Mathematics)."
+  },
+  {
+    "doc_id": "math_205_bulletin",
+    "title": "MATH 205: Discrete Mathematics",
+    "text": "MATH 205 Discrete Mathematics. Introduction to mathematical reasoning and discrete structures. Propositional and predicate logic, set theory, functions, relations, mathematical induction, combinatorics, recurrence relations, and elementary graph theory. Recommended prerequisite for upper-level theoretical computer science courses."
+  },
+  {
+    "doc_id": "academic_probation_rules",
+    "title": "Trinity College Academic Standing and Probation",
+    "text": "Academic Standing Policy: To remain in good academic standing, full-time undergraduate students must maintain a cumulative Grade Point Average (GPA) of at least 2.000 and successfully earn a minimum of 3.0 course credits per semester. Students falling below these minimum thresholds are placed on Academic Probation and must meet weekly with the Academic Advising Center."
+  },
+  {
+    "doc_id": "engineering_minor_rules",
+    "title": "Engineering Minor Requirements for CS Majors",
+    "text": "Minor in Engineering: Open to all undergraduate students. Requires completion of 5 engineering courses including ENGR 225 (Electric Circuits), ENGR 232 (Engineering Materials), and three 300-level engineering electives approved by the department chair. Computer Science majors may count ENGR 323 (Digital Computer Design) toward both the CS major and Engineering minor."
+  }
+]
